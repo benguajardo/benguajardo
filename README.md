@@ -2,9 +2,19 @@
 
 💻 Software Engineer | Backend Developer (Python)
 
-I'm a Software Engineer with experience in building web applications and REST APIs using Python and Django REST Framework. I have worked on real projects developing solutions from scratch, including backend, frontend, and database design.
+I'm a Software Engineer with experience building web applications and REST APIs using Python and Django REST Framework. I have developed real-world projects from scratch, including backend, frontend, and database design.
 
 🚀 Currently looking for opportunities as a Backend or Full-Stack Developer
+
+---
+
+## 📊 Insights
+
+* 🔧 **3+ web applications** developed from scratch
+* ⚙️ **REST APIs** with CRUD operations and database integration
+* 🗄️ Experience designing and managing **relational databases (MySQL)**
+* 👥 Experience working under **Agile methodologies (Scrum)**
+* 🚀 Focus on writing **clean, maintainable, and scalable code**
 
 ---
 
@@ -17,11 +27,11 @@ I'm a Software Engineer with experience in building web applications and REST AP
 
 ---
 
-## 📌 What I'm focusing on
+## 🎯 Current Focus
 
-* Building scalable backend applications
-* Improving API design and performance
-* Strengthening my full-stack development skills
+* Building scalable backend systems
+* Improving API performance and structure
+* Strengthening full-stack development skills
 
 ---
 
@@ -29,7 +39,10 @@ I'm a Software Engineer with experience in building web applications and REST AP
 
 * LinkedIn: https://www.linkedin.com/in/benjamin-guajardo-parra
 * Email: [contacto.benjaminguajardo@gmail.com](mailto:contacto.benjaminguajardo@gmail.com)
-
+<a href="https://github.com/benguajardo">
+  <img height="180em"  width=42% src="https://github-readme-stats-eight-theta.vercel.app/api?username=benguajardo&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em"  width=42% src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=benguajardo&layout=compact&langs_count=8&theme=algolia"/>
+</a>
 
 
 <!--
